@@ -1,4 +1,4 @@
-Basically you'll download two things:
+microfeed stores data in Cloudflare D1 and R2. Therefore, you'll download two things to backup your microfeed data:
 * a sqlite database from [Cloudflare D1](https://developers.cloudflare.com/d1/), including all metadata.
 * media files from [Cloudflare R2](https://developers.cloudflare.com/r2/), including audio, image, video...
 
